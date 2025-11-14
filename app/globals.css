@@ -1,0 +1,150 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-50: 239 246 255;
+  --primary-100: 219 234 254;
+  --primary-200: 191 219 254;
+  --primary-300: 147 197 253;
+  --primary-400: 96 165 250;
+  --primary-500: 59 130 246;
+  --primary-600: 37 99 235;
+  --primary-700: 29 78 216;
+  --primary-800: 30 64 175;
+  --primary-900: 30 58 138;
+}
+
+@layer utilities {
+  .text-primary-50 { color: rgb(var(--primary-50)); }
+  .text-primary-100 { color: rgb(var(--primary-100)); }
+  .text-primary-200 { color: rgb(var(--primary-200)); }
+  .text-primary-300 { color: rgb(var(--primary-300)); }
+  .text-primary-400 { color: rgb(var(--primary-400)); }
+  .text-primary-500 { color: rgb(var(--primary-500)); }
+  .text-primary-600 { color: rgb(var(--primary-600)); }
+  .text-primary-700 { color: rgb(var(--primary-700)); }
+  .text-primary-800 { color: rgb(var(--primary-800)); }
+  .text-primary-900 { color: rgb(var(--primary-900)); }
+
+  .bg-primary-50 { background-color: rgb(var(--primary-50)); }
+  .bg-primary-100 { background-color: rgb(var(--primary-100)); }
+  .bg-primary-200 { background-color: rgb(var(--primary-200)); }
+  .bg-primary-300 { background-color: rgb(var(--primary-300)); }
+  .bg-primary-400 { background-color: rgb(var(--primary-400)); }
+  .bg-primary-500 { background-color: rgb(var(--primary-500)); }
+  .bg-primary-600 { background-color: rgb(var(--primary-600)); }
+  .bg-primary-700 { background-color: rgb(var(--primary-700)); }
+  .bg-primary-800 { background-color: rgb(var(--primary-800)); }
+  .bg-primary-900 { background-color: rgb(var(--primary-900)); }
+
+  .border-primary-50 { border-color: rgb(var(--primary-50)); }
+  .border-primary-100 { border-color: rgb(var(--primary-100)); }
+  .border-primary-200 { border-color: rgb(var(--primary-200)); }
+  .border-primary-300 { border-color: rgb(var(--primary-300)); }
+  .border-primary-400 { border-color: rgb(var(--primary-400)); }
+  .border-primary-500 { border-color: rgb(var(--primary-500)); }
+  .border-primary-600 { border-color: rgb(var(--primary-600)); }
+  .border-primary-700 { border-color: rgb(var(--primary-700)); }
+  .border-primary-800 { border-color: rgb(var(--primary-800)); }
+  .border-primary-900 { border-color: rgb(var(--primary-900)); }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100 dark:bg-gray-800;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 dark:bg-gray-600 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-400 dark:bg-gray-500;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-out;
+}
+
+/* Payment form styles */
+.payment-form {
+  @apply bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6;
+}
+
+.payment-method-card {
+  @apply border-2 border-gray-200 dark:border-gray-700 rounded-lg p-4 cursor-pointer transition-all hover:border-blue-500 hover:shadow-md;
+}
+
+.payment-method-card.active {
+  @apply border-blue-500 bg-blue-50 dark:bg-blue-900/20;
+}
+
+/* Trinity MOAT specific styles */
+.trinity-card {
+  @apply bg-gradient-to-br from-white to-gray-50 dark:from-gray-800 dark:to-gray-900 rounded-xl shadow-lg p-6 border border-gray-200 dark:border-gray-700;
+}
+
+.stat-card {
+  @apply bg-white dark:bg-gray-800 rounded-lg p-4 shadow-md border border-gray-100 dark:border-gray-700;
+}
+
+/* Legal content styles */
+.legal-content {
+  @apply max-w-4xl mx-auto px-6 py-12;
+}
+
+.legal-content h1 {
+  @apply text-4xl font-bold text-gray-900 mb-6;
+}
+
+.legal-content h2 {
+  @apply text-2xl font-semibold text-gray-900 mt-8 mb-4;
+}
+
+.legal-content h3 {
+  @apply text-xl font-semibold text-gray-900 mt-6 mb-3;
+}
+
+.legal-content p {
+  @apply text-gray-700 mb-4 leading-relaxed;
+}
+
+.legal-content ul {
+  @apply list-disc list-inside text-gray-700 mb-4 space-y-2;
+}
+
+.legal-content ol {
+  @apply list-decimal list-inside text-gray-700 mb-4 space-y-2;
+}
+
+.legal-content a {
+  @apply text-primary-600 hover:text-primary-700 underline;
+}
+
+.legal-content strong {
+  @apply font-semibold text-gray-900;
+}

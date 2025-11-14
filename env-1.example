@@ -1,0 +1,10 @@
+# Supabase Configuration
+NEXT_PUBLIC_SUPABASE_URL=your_supabase_project_url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+
+# Midtrans Configuration
+NEXT_PUBLIC_MIDTRANS_CLIENT_KEY=your_midtrans_client_key
+NEXT_PUBLIC_MIDTRANS_SNAP_URL=https://app.sandbox.midtrans.com/snap/snap.js
+
+# Application URLs
+NEXT_PUBLIC_APP_URL=http://localhost:3000
